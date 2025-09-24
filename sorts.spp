@@ -1,0 +1,66 @@
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+// Вставки
+template <typename T>
+void insertion_sort(vector<T>& a) {
+    for (int i = 1; i < (int)a.size(); i++) {
+        T key = a[i];
+        int j = i - 1;
+        while (j >= 0 && a[j] > key) {
+            a[j + 1] = a[j];
+            j--;
+        }
+        a[j + 1] = key;
+    }
+}
+
+// Выбор
+template <typename T>
+void selection_sort(vector<T>& a) {
+    for (int i = 0; i < (int)a.size(); i++) {
+        int minIndex = i;
+        for (int j = i + 1; j < (int)a.size(); j++) {
+            if (a[j] < a[minIndex]) minIndex = j;
+        }
+        swap(a[i], a[minIndex]);
+    }
+}
+
+// Обмен
+template <typename T>
+void exchange_sort(vector<T>& a) {
+    for (int i = 0; i < (int)a.size(); i++) {
+        for (int j = i + 1; j < (int)a.size(); j++) {
+            if (a[i] > a[j]) swap(a[i], a[j]);
+        }
+    }
+}
+
+// Пузырёк
+template <typename T>
+void bubble_sort(vector<T>& a) {
+    for (int i = 0; i < (int)a.size(); i++) {
+        for (int j = 0; j < (int)a.size() - 1; j++) {
+            if (a[j] > a[j + 1]) swap(a[j], a[j + 1]);
+        }
+    }
+}
+
+// Улучшенный пузырёк
+template <typename T>
+void optimized_bubble_sort(vector<T>& a) {
+    bool swapped = true;
+    int n = a.size();
+    while (swapped) {
+        swapped = false;
+        for (int i = 1; i < n; i++) {
+            if (a[i - 1] > a[i]) {
+                swap(a[i - 1], a[i]);
+                swapped = true;
+            }
+        }
+        n--;
+    }
+}

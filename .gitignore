@@ -1,0 +1,70 @@
+# Компиляция и бинарные файлы
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.out
+*.bin
+*.elf
+*.class
+*.pdb
+*.ilk
+*.idb
+*.sdf
+*.opensdf
+*.suo
+*.tlog
+*.log
+*.log.*
+*.cache
+*.cache.*
+*.cache/
+*.cache/
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+*.cbp
+*.layout
+*.code-workspace
+*.iws
+*.ipr
+*.iml
+
+# ОС-специфичные файлы
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+
+# Папки сборки
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# CMake
+CMakeFiles/
+cmake-build-*/
+CMakeCache.txt
+CMakeLists.txt.user
+
+# Скрытые файлы (кроме .gitignore и .gitattributes)
+.*
+!.gitignore
+!.gitattributes
+!.gitmodules
+!README.md
